@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sqli-detector"
+version = "2.0.0"
+description = "SQL Injection Detector — login inputlarini real SQL bazaga qarshi tekshiradi va hujumni ko'rsatadi"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.8"
+authors = [
+    {name = "SQLI Team"}
+]
+keywords = ["sql-injection", "security", "cybersecurity", "penetration-testing", "flask"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Education",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Security",
+    "Topic :: Education",
+]
+dependencies = [
+    "flask>=2.0",
+    "sqlparse>=0.4",
+    "colorama>=0.4",
+]
+
+[project.urls]
+Homepage = "https://github.com/username/sqli-detector"
+Repository = "https://github.com/username/sqli-detector"
+Issues = "https://github.com/username/sqli-detector/issues"
+
+[project.scripts]
+sqli-detector = "sqli_detector.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["sqli_detector*"]
+
+[tool.setuptools.package-data]
+sqli_detector = ["templates/*.html"]
